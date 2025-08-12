@@ -2,6 +2,7 @@
 
 **Quick access:**
 * Liiive: https://liiive.now/l08nbpimm9b8
+* Leiden Map and Atlas Collection (searched on Malabar): https://digitalcollections.universiteitleiden.nl/search/malabar?type=edismax&cp=collection%3Aubl_maps
 * Leupe Collection: https://theseusviewer.org/?iiif-content=https%3A%2F%2Fdata.globalise.huygens.knaw.nl%2Fmanifests%2Fmaps%2F4.VEL.json
 * Allmaps Editor: https://editor.allmaps.org/
 
@@ -38,18 +39,19 @@ The goal of this hands-on session is to get a sense of the kind of information t
 
 Since the maps selected by the Necessary Reunions project are already georeferenced, we can look at other maps from the Dutch National Archives, for instance from the [Leupe Collection](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL). In order to load them in Allmaps, follow these steps:
 
-1. Go to the [Theseus Viewer](https://theseusviewer.org/?iiif-content=https%3A%2F%2Fdata.globalise.huygens.knaw.nl%2Fmanifests%2Fmaps%2F4.VEL.json) where we made available all images from the Leupe Collection.
-<img width="1166" height="688" alt="image" src="https://github.com/user-attachments/assets/07a6a16e-4c05-4b7d-989b-68194032ce9e" />
+1. Go to the [Leiden Maps and Atlases Collection](https://digitalcollections.universiteitleiden.nl/search/malabar?type=edismax&cp=collection%3Aubl_maps)
+<img width="1353" height="912" alt="afbeelding" src="https://github.com/user-attachments/assets/b396f3c8-684e-490d-9f03-cd417187b26b" />
 
-2. Browse the collections (A, B and C) that are loaded, until you find the map you want to georeference. 
-<img width="1166" height="688" alt="image" src="https://github.com/user-attachments/assets/eb676e50-6acf-410a-9f30-a0fcac0bd4c9" />
 
-3. In the overview panel on the left, click `IIIF Manifest Link` and copy it. 
-<img width="1166" height="688" alt="image" src="https://github.com/user-attachments/assets/fcbb2cf4-95dd-4657-a114-24cb5d007752" />
+2. Click a map you like (or search for other terms and areas).
+<img width="1353" height="912" alt="afbeelding" src="https://github.com/user-attachments/assets/0856ec80-820d-4fba-827d-9547c28af37f" />
+
+
+3. Scroll down and click the `IIIF Manifest` Link and copy it from you address bar.
+<img width="861" height="252" alt="afbeelding" src="https://github.com/user-attachments/assets/dd3636af-5f94-4a1e-9f11-84367feeffd5" />
 
 4. Head to [Allmaps](https://editor.allmaps.org/) and paste the IIIF manifest link and hit ENTER.
 <img width="1166" height="688" alt="image" src="https://github.com/user-attachments/assets/6932c66c-dadd-4c11-be43-318ddccf0fb8" />
-
 
 5. The map will be loaded in Allmaps, and you can start georeferencing it! 
 <img width="1166" height="688" alt="image" src="https://github.com/user-attachments/assets/ceab8b16-7d1d-464f-8705-a0d34fab6ab5" />
@@ -68,7 +70,7 @@ Since the maps selected by the Necessary Reunions project are already georeferen
 4. Inspect the result and improve or add more points where needed.
 <img width="1166" height="688" alt="image" src="https://github.com/user-attachments/assets/8ba05a9c-0ce1-4cb5-a7db-e0bb10157440" />
 
-5. You can also view the map in the Allmaps Viewer. Use the same link you copied earlier and paste it in. The toggles in the bottom of the page allow you to remove the map's background.
+5. You can also view the map in the [Allmaps Viewer](https://viewer.allmaps.org). Use the same link you copied earlier and paste it in. The toggles in the bottom of the page allow you to remove the map's background.
 <img width="1166" height="688" alt="image" src="https://github.com/user-attachments/assets/e53da0a4-b8c4-4d4f-80bd-23dd975627d8" />
 
 
