@@ -1,9 +1,6 @@
 Quick access:
 
-Liiive: https://liiive.now/l08nbpimm9b8
-Leiden Map and Atlas Collection (searched on Asia): https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps
-Allmaps Editor: https://editor.allmaps.org/
-Allmaps Viewer: https://viewer.allmaps.org/
+Liiive: https://liiive.now/l08nbpimm9b8 < br / > Leiden Map and Atlas Collection (searched on Asia): https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps < br / >Allmaps Editor: https://editor.allmaps.org/< br / > Viewer: https://viewer.allmaps.org/
 
 Allmaps
 Since the maps selected by the Necessary Reunions project are already georeferenced, we can look at other maps from the Dutch National Archives, for instance from the [Leupe Collection](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL). In order to load them in Allmaps, follow these steps:
