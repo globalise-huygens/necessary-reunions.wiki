@@ -1,9 +1,11 @@
 Quick access:
 
-* Liiive: https://liiive.now/l08nbpimm9b8. 
-* Leiden Map and Atlas Collection (searched on Asia): https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps. 
+**For Georeferencing: **
 * Allmaps Editor: https://editor.allmaps.org/. 
 * Allmaps Viewer: https://viewer.allmaps.org/. 
+
+**For Annotation:**
+* Liiive: https://liiive.now/l08nbpimm9b8.
 
 **Georeferencing Activity in Allmaps** 
 
