@@ -1,27 +1,43 @@
 Quick access:
 
-Liiive: https://liiive.now/l08nbpimm9b8 < br / > Leiden Map and Atlas Collection (searched on Asia): https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps < br / >Allmaps Editor: https://editor.allmaps.org/< br / > Viewer: https://viewer.allmaps.org/
+* Liiive: https://liiive.now/l08nbpimm9b8. 
+* Leiden Map and Atlas Collection (searched on Asia): https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps. 
+* Allmaps Editor: https://editor.allmaps.org/. 
+* Allmaps Viewer: https://viewer.allmaps.org/. 
 
-Allmaps
-Since the maps selected by the Necessary Reunions project are already georeferenced, we can look at other maps from the Dutch National Archives, for instance from the [Leupe Collection](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL). In order to load them in Allmaps, follow these steps:
+**Georeferencing Activity in Allmaps** 
 
-Go to the [Leiden Maps and Atlases Collection](https://digitalcollections.universiteitleiden.nl/search/malabar?type=edismax&cp=collection%3Aubl_maps)
+Since the maps selected by the Necessary Reunions project are already georeferenced, we can look at other maps from the Dutch National Archives, for instance from the [Leupe Collection](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL) or [Leiden Maps and Atlases Collection](https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps)
+
+In order to load them in Allmaps, follow these steps:
+
+Go to the [Leiden Maps and Atlases Collection](https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps)
 <img width="1512" height="982" alt="Image" src="https://github.com/user-attachments/assets/d08da50b-87d3-4557-b8c5-5468070fda97" />
+
 Click a map you like (or search for other terms and areas).
-afbeelding
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 18 26" src="https://github.com/user-attachments/assets/b1e19527-2813-41df-a0a1-33fa6788225a" />
+
 Scroll down and click the IIIF Manifest Link and copy it from you address bar.
-afbeelding
-Head to [Allmaps](https://editor.allmaps.org/) and paste the IIIF manifest link and hit ENTER.
-image
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 18 42" src="https://github.com/user-attachments/assets/71e942d1-bf57-4758-be41-bdf28ce86b34" />
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 21 50" src="https://github.com/user-attachments/assets/fc3faedb-1f63-48d7-a127-9dce93c455b3" />
+
+Head to [Allmaps](https://editor.allmaps.org/) and paste the IIIF manifest link and hit ENTER. 
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 25 59" src="https://github.com/user-attachments/assets/ffbad3d0-a391-4b65-8a98-9e56c873b2a5" />
+
 The map will be loaded in Allmaps, and you can start georeferencing it!
-image
+
 How to georeference?
+
 Start by selecting only the map part of the image by drawing a mask in the second step in the Allmaps Editor.
-image
-Then, pick a point on the image (left) and a corresponding point on the world map (right). You can zoom in.
-image
-At a minimum, you need 3 of these 'ground control points' to get a result.
-image
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 27 17" src="https://github.com/user-attachments/assets/0b1e8831-2615-48b4-ae44-dadd4782d01d" />
+
+Then, pick a point on the image (left) and a corresponding point on the world map (right). You can zoom in. At a minimum, you need 3 of these 'ground control points' to get a result.
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 33 23" src="https://github.com/user-attachments/assets/6f074519-cf4f-429b-b009-4a4805993cec" />
+
 Inspect the result and improve or add more points where needed.
 image
 You can also view the map in the [Allmaps Viewer](https://viewer.allmaps.org/). Use the same link you copied earlier and paste it in. The toggles in the bottom of the page allow you to remove the map's background.
@@ -33,6 +49,7 @@ We'll use the collaborative annotation environment [Liiive](https://liiive.now/)
 When annotating, please use the following guidelines:
 
 Annotate the maps with any information you find interesting or relevant. This can be anything from toponyms, to geographical features, to other iconography. Where possible, use the polygon drawing tool to mark the area of interest.
+
 You can add extra information on this area in a free text comment field. To give this information a bit more structure, put a transcription of the text between "quotes". Similarly, if you want to tag an area of the map, prefix your tags with a #.
 Besides transcribing and tagging, you can also include urls to external sources that provide more information on the area that you are annotating. For instance, you could link to the Wikipedia/Wikidata page, or link to the GeoNames page of a place. The fact that these urls start with http will make them stand out from other annotations.
 Any other remarks and comments can be added in the free text comment field like normal text.
