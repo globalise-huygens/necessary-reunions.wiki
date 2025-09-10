@@ -9,7 +9,7 @@ Allmaps
 Since the maps selected by the Necessary Reunions project are already georeferenced, we can look at other maps from the Dutch National Archives, for instance from the [Leupe Collection](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL). In order to load them in Allmaps, follow these steps:
 
 Go to the [Leiden Maps and Atlases Collection](https://digitalcollections.universiteitleiden.nl/search/malabar?type=edismax&cp=collection%3Aubl_maps)
-afbeelding
+<img width="1512" height="982" alt="Image" src="https://github.com/user-attachments/assets/d08da50b-87d3-4557-b8c5-5468070fda97" />
 Click a map you like (or search for other terms and areas).
 afbeelding
 Scroll down and click the IIIF Manifest Link and copy it from you address bar.
