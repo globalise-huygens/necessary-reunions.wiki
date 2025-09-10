@@ -51,7 +51,7 @@ Annotating in Liiive
 
 We'll use the collaborative annotation environment [Liiive](https://liiive.now/) to annotate our collection of maps. Our collection of maps can be found here: https://liiive.now/l08nbpimm9b8
 
-The maps in this collection focus on Kerala in Southen India. Some of these maps are already partly annotated. Find a map with scope for annotation. When annotating, please use the following guidelines:
+The maps in this collection focus on Kerala in Southern India. Some of these maps are already partly annotated. Find a map with scope for annotation. When annotating, please use the following guidelines:
 
 Annotate the maps with any information you find interesting or relevant. This can be anything from toponyms, to geographical features, to other iconography. Where possible, use **the polygon drawing tool** to mark the area of interest. First click on the polygon drawing tool. 
 
