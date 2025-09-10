@@ -15,6 +15,16 @@ Since the maps selected by the Necessary Reunions project are already georeferen
 Step 1: Open [Leupe Collection](https://theseusviewer.org/?iiif-content=https%3A%2F%2Fdata.globalise.huygens.knaw.nl%2Fmanifests%2Fmaps%2F4.VEL.json) and identify a type of map, region and subsequently map you want to work with. Choose a map of a region you are familiar with or challenge yourself! 
 <img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 10 58" src="https://github.com/user-attachments/assets/e0d22d2c-c5f9-4679-b78c-96eb972094a3" />
 <img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 11 16" src="https://github.com/user-attachments/assets/f1ca9f0e-981b-4e7d-8f88-373d88d59bbd" />
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 51 17" src="https://github.com/user-attachments/assets/060f959b-a1cc-47e8-b7bc-973f18aaeabf" />
+
+Step 2: You will now need to load this map into AllMaps. To do so, click the IIIF Manifest link on the map page. It will open up a new page. Copy the URL of the page that opens up and paste this into the Allmaps Editor. 
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 12 00" src="https://github.com/user-attachments/assets/c86c59f9-cf87-4a10-ba0b-803eb85d2069" />
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 12 15" src="https://github.com/user-attachments/assets/df92b2a1-b4ad-4012-8e7d-ba4f7a44d452" />
+
+
+
 
 
 
