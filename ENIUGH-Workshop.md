@@ -31,43 +31,19 @@ Then identifying a point on the old map, and a corresponding point on the modern
 
 <img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 18 55" src="https://github.com/user-attachments/assets/46ae236e-5a04-418c-80df-0dcde1866dc4" />
 
+Inspect the results and see if you need to make any improvements. 
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 20 16" src="https://github.com/user-attachments/assets/3badbc64-b383-40dd-a82a-a04c0cd03f18" />
+
+
+Step 5: When happy with the results of your georeferencing, you can view it in the [Allmaps Viewer](https://viewer.allmaps.org/). Use the same link you copied earlier and paste it in. The toggles in the bottom of the page allow you to remove the map's background.
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 11 02 57" src="https://github.com/user-attachments/assets/ff7be65f-33fe-424d-97a7-5a6f34176f65" />
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 20 16" src="https://github.com/user-attachments/assets/223f6535-ed46-4416-995a-65a6cae1b247" />
 
 
 
 
-In order to load them in Allmaps, follow these steps:
-
-Go to the [Leiden Maps and Atlases Collection](https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps)
-<img width="1512" height="982" alt="Image" src="https://github.com/user-attachments/assets/d08da50b-87d3-4557-b8c5-5468070fda97" />
-
-Click a map you like (or search for other terms and areas).
-<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 18 26" src="https://github.com/user-attachments/assets/b1e19527-2813-41df-a0a1-33fa6788225a" />
-
-Scroll down and click the IIIF Manifest Link and copy it from you address bar.
-
-<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 18 42" src="https://github.com/user-attachments/assets/71e942d1-bf57-4758-be41-bdf28ce86b34" />
-
-<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 21 50" src="https://github.com/user-attachments/assets/fc3faedb-1f63-48d7-a127-9dce93c455b3" />
-
-Head to [Allmaps](https://editor.allmaps.org/) and paste the IIIF manifest link and hit ENTER. 
-<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 25 59" src="https://github.com/user-attachments/assets/ffbad3d0-a391-4b65-8a98-9e56c873b2a5" />
-
-The map will be loaded in Allmaps, and you can start georeferencing it!
-
-How to georeference?
-
-Start by selecting only the map part of the image by drawing a mask in the second step in the Allmaps Editor.
-
-<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 27 17" src="https://github.com/user-attachments/assets/0b1e8831-2615-48b4-ae44-dadd4782d01d" />
-
-Then, pick a point on the image (left) and a corresponding point on the world map (right). You can zoom in. At a minimum, you need 3 of these 'ground control points' to get a result.
-
-<img width="1512" height="982" alt="Screenshot 2025-09-10 at 07 33 23" src="https://github.com/user-attachments/assets/6f074519-cf4f-429b-b009-4a4805993cec" />
-
-Inspect the result and improve or add more points where needed.
-image
-You can also view the map in the [Allmaps Viewer](https://viewer.allmaps.org/). Use the same link you copied earlier and paste it in. The toggles in the bottom of the page allow you to remove the map's background.
-image
 Liiive
 image
 We'll use the collaborative annotation environment [Liiive](https://liiive.now/) to annotate our collection of maps. Our collection of maps can be found here: https://liiive.now/l08nbpimm9b8
