@@ -1,7 +1,7 @@
 Quick access:
 
-**For Georeferencing: **
-* Allmaps Editor: https://editor.allmaps.org/. 
+**For Georeferencing:** 
+* Leupe Collection: (https://theseusviewer.org/?iiif-content=https%3A%2F%2Fdata.globalise.huygens.knaw.nl%2Fmanifests%2Fmaps%2F4.VEL.json)* Allmaps Editor: https://editor.allmaps.org/. 
 * Allmaps Viewer: https://viewer.allmaps.org/. 
 
 **For Annotation:**
