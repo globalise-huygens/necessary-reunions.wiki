@@ -10,7 +10,13 @@ Quick access:
 
 **Georeferencing Activity in Allmaps** 
 
-Since the maps selected by the Necessary Reunions project are already georeferenced, we can look at other maps from the Dutch National Archives, for instance from the [Leupe Collection](https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL) or [Leiden Maps and Atlases Collection](https://digitalcollections.universiteitleiden.nl/search/asia?type=edismax&cp=collection%3Aubl_maps)
+Since the maps selected by the Necessary Reunions project are already georeferenced, we will use other maps from the [Leupe Collection](https://theseusviewer.org/?iiif-content=https%3A%2F%2Fdata.globalise.huygens.knaw.nl%2Fmanifests%2Fmaps%2F4.VEL.json)
+
+Step 1: Open [Leupe Collection](https://theseusviewer.org/?iiif-content=https%3A%2F%2Fdata.globalise.huygens.knaw.nl%2Fmanifests%2Fmaps%2F4.VEL.json) and identify a type of map, region and subsequently map you want to work with. Choose a map of a region you are familiar with or challenge yourself! 
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 10 58" src="https://github.com/user-attachments/assets/e0d22d2c-c5f9-4679-b78c-96eb972094a3" />
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 11 16" src="https://github.com/user-attachments/assets/f1ca9f0e-981b-4e7d-8f88-373d88d59bbd" />
+
+
 
 In order to load them in Allmaps, follow these steps:
 
