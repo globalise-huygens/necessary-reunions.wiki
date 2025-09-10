@@ -23,6 +23,13 @@ Step 2: You will now need to load this map into AllMaps. To do so, click the III
 
 <img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 12 15" src="https://github.com/user-attachments/assets/df92b2a1-b4ad-4012-8e7d-ba4f7a44d452" />
 
+Step 4: Begin georeferencing. To do this, first draw a mask around the map which is simply indicating the boundaries of a map. 
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 13 16" src="https://github.com/user-attachments/assets/bf93b720-d785-4ab8-b5cf-e980ff11bcfa" />
+
+
+Then identifying a point on the old map, and a corresponding point on the modern day map. The more points you identify and the more spread out they are, the better the georeferencing will be. 
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 10 18 55" src="https://github.com/user-attachments/assets/46ae236e-5a04-418c-80df-0dcde1866dc4" />
 
 
 
