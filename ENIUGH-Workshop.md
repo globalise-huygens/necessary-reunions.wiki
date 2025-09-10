@@ -45,28 +45,28 @@ Step 5: When happy with the results of your georeferencing, you can view it in t
 
 
 
-Liiive
-image
+Annotating in Liiive
+
 We'll use the collaborative annotation environment [Liiive](https://liiive.now/) to annotate our collection of maps. Our collection of maps can be found here: https://liiive.now/l08nbpimm9b8
 
-When annotating, please use the following guidelines:
+The maps in this collection focus on Kerala in Southen India. Some of these maps are already partly annotated. Find a map with scope for annotation. When annotating, please use the following guidelines:
 
-Annotate the maps with any information you find interesting or relevant. This can be anything from toponyms, to geographical features, to other iconography. Where possible, use the polygon drawing tool to mark the area of interest.
+Annotate the maps with any information you find interesting or relevant. This can be anything from toponyms, to geographical features, to other iconography. Where possible, use **the polygon drawing tool** to mark the area of interest. First click on the polygon drawing tool. 
 
-You can add extra information on this area in a free text comment field. To give this information a bit more structure, put a transcription of the text between "quotes". Similarly, if you want to tag an area of the map, prefix your tags with a #.
-Besides transcribing and tagging, you can also include urls to external sources that provide more information on the area that you are annotating. For instance, you could link to the Wikipedia/Wikidata page, or link to the GeoNames page of a place. The fact that these urls start with http will make them stand out from other annotations.
-Any other remarks and comments can be added in the free text comment field like normal text.
-Enter every new comment for the same area on a new line, or reply to an existing comment for each of the transcription, tags, and urls. This way, we can easily filter and search through the annotations later on.
-Examples
-Here are some examples of how you could annotate a map:
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 11 18 17" src="https://github.com/user-attachments/assets/66d4c462-dc8d-4645-9c51-0f30aa1c7419" />
 
-Transcription
+Then draw a bounding box around the text or icon you want to annotate. 
 
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 11 25 56" src="https://github.com/user-attachments/assets/eb54ca6a-f483-462c-8e11-4ef7a943fa10" />
 
-Tag
+You can add extra information on this area in a free text comment field. To give this information a bit more structure, put a transcription of the text between "quotes". Similarly, if you want to tag an area of the map, prefix your tags with a #. Besides transcribing and tagging, you can also include urls to external sources that provide more information on the area that you are annotating. For instance, you could link to the Wikipedia/Wikidata page, or link to the GeoNames page of a place. The fact that these urls start with http will make them stand out from other annotations.
+Any other remarks and comments can be added in the free text comment field like normal text. Enter every new comment for the same area on a new line, or reply to an existing comment for each of the transcription, tags, and urls. This way, we can easily filter and search through the annotations later on.
 
 
-Full example
+Here are an example of how you could annotate a map:
+
+<img width="1512" height="982" alt="Screenshot 2025-09-10 at 11 21 43" src="https://github.com/user-attachments/assets/2d77ec88-9ee5-4e03-ae09-c41d710e7a59" />
+
 
 
 The goal of this hands-on session is to get a sense of the kind of information that can be extracted from these maps. We are not looking for a complete transcription or annotation of the maps. Feel free to annotate as much or as little as you like.
